@@ -1,7 +1,7 @@
 # OverLARP
 <img width="2000" height="1128" alt="image" src="https://github.com/user-attachments/assets/262e4efd-977a-49dc-b786-81f698681a38" />
 
-> OverLARP, our MiniFRC 12 Robot!!
+> OverLARP, our MiniFRC 12.5 Robot!!
 
 ## About
 Welcome to OverLARP code respository, A repository for the programmers of MiniFRC team [83] Pink Fluffy Unicorns! Code will be updated frequently and changes will be documented in the [discussion page](https://github.com/Turtlerock0010/OverLARP/discussions) for changes. For spectators of the repository, please feel free to comb through the repository to see how we do things here or copy some code for use in your robot!
