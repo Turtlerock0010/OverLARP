@@ -4,13 +4,13 @@
 > OverLARP, our MiniFRC 12.5 Robot!!
 
 ## About
-Welcome to OverLARP code respository, A repository for the programmers of MiniFRC team [83] Pink Fluffy Unicorns! Code will be updated frequently and changes will be documented in the [discussion page](https://github.com/Turtlerock0010/OverLARP/discussions) for changes. For spectators of the repository, please feel free to comb through the repository to see how we do things here or copy some code for use in your robot!
+Welcome to OverLARP code respository, A repository for the programmers of MiniFRC team [83] Pink Fluffy Minicorns! Code will be updated frequently and changes will be documented in the [discussion page](https://github.com/Turtlerock0010/OverLARP/discussions) for changes. For spectators of the repository, please feel free to comb through the repository to see how we do things here or copy some code for use in your robot!
 
 > [!IMPORTANT]
 > For team members accessing the code to push into the NoU3, please use go to [the releases page](https://github.com/Turtlerock0010/OverLARP/releases) and download the first file for stable code. Also, code WILL be quick released! Large articles stay in discussions!
 
 > [!NOTE]
-> As an alternative to [the releases page](https://github.com/Turtlerock0010/OverLARP/releases), copy and pasting is still viable through looking in the `src` folder! Although, I wouldn't necessarily recommend accessing the code that way due to the multi-file nature of it.
+> The Pink Fluffy Minicorns is a B team of The Pink Fluffy Unicorns where everyone is simultaneously part of both teams.
 
 
 
